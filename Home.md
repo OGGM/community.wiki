@@ -1,5 +1,7 @@
 Welcome to the community wiki!
 
-Contents:
-- [[Hub Privacy Notice]]
-- [[Classroom user groups]]
+- [[Home]]
+- **OGGM Hubs**
+  - [[Hub Privacy Notice]]
+  - [[Administrating OGGM classroom and hub]]
+  - [[Classroom user groups]]
