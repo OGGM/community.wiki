@@ -1,4 +1,5 @@
-Contents:
+## Contents
+
 - [[Home]]
 - **OGGM Hubs**
   - [[Hub Privacy Notice]]
