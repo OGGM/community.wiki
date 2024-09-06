@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]]<br>
 **OGGM Hubs**
   - [[Hub Privacy Notice]]
   - [[Administrating OGGM classroom and hub]]
