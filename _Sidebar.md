@@ -1,5 +1,5 @@
 - [[Home]]
 - **OGGM Hubs**
   - [[Hub Privacy Notice]]
-  - [[Administrating OGGM classroom and hub]]
+  - [[Administrating the OGGM hubs]]
   - [[Classroom user groups]]
