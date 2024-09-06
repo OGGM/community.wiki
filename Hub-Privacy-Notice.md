@@ -10,7 +10,7 @@ As administrators of OGGM Hub and OGGM Classroom, we have the capability to view
 All user data is securely stored on the OGGM cluster at the University of Bremen. We do not intend to actively monitor individual activities or share your personal data with third parties. Our goal is to maintain the confidentiality and integrity of your data at all times.
 
 ## Analytics
-We utilize Plausible for analytics to help improve our services. This tool helps us conduct simple analyses without collecting personal data. Additionally, we store non-personal data related to usage patterns to better understand user needs and enhance our services.
+We utilize Plausible Analytics to help improve our services. This tool helps us conduct simple analyses without collecting personal data. Additionally, we store non-personal data related to usage patterns to better understand user needs.
 
 ## Data Responsibility
 We do not take responsibility for the loss of data. Users are advised not to share sensitive data on the hub and should ensure regular backups of their data to safeguard against potential loss.
@@ -18,4 +18,4 @@ We do not take responsibility for the loss of data. Users are advised not to sha
 ## Commitment to Privacy
 We take your privacy seriously and will handle your information with the utmost respect and responsibility. Our use of data is aimed solely at improving service quality and user experience.
 
-Thank you for choosing OGGM Hub and OGGM Classroom. Should you have any questions about our privacy practices, please feel free to contact us.
+Should you have any questions about our privacy practices, please feel free to contact us.
