@@ -1,3 +1,5 @@
 Contents:
-- [[Hub Privacy Notice]]
-- [[Classroom user groups]]
+- [[Home]]
+- **OGGM Hubs**
+  - [[Hub Privacy Notice]]
+  - [[Classroom user groups]]
